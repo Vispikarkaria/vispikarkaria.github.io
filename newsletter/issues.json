@@ -1,0 +1,22 @@
+{
+  "title": "The Learning Frontier",
+  "title_approved": true,
+  "subscription_url": null,
+  "published_issues": [
+    {
+      "id": "issue-001",
+      "title": "Top research papers of the week",
+      "date": "2026-11-29",
+      "coverage": {
+        "start": "2026-11-23",
+        "end": "2026-11-29",
+        "timezone": "America/New_York"
+      },
+      "url": "https://vispikarkaria.github.io/newsletter/issues/2026-11-29/",
+      "path": "issues/2026-11-29/index.html",
+      "excerpt": "Certificates for simulations, molecules from spectra, and forecasts under change.",
+      "paper_count": 9,
+      "reading_minutes": 8
+    }
+  ]
+}
